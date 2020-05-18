@@ -11,6 +11,6 @@ HTML & CSS: guía práctica
 * Ejercicios - Tablas 2 
 * Ejercicios - Formularios 1 
 * Ejercicios - Formularios 2 
-* Ejercicios - Formularios (HTML5) [Ejemplo](~/formularios-html5.png)
+* Ejercicios - Formularios (HTML5) [Ejemplo](../formularios-html5.png)
 
- ![Ejemplo2](~/formularios-html5.png)
+ ![Ejemplo2](../formularios-html5.png)
