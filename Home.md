@@ -13,4 +13,4 @@ HTML & CSS: guía práctica
 * Ejercicios - Formularios 2 
 * Ejercicios - Formularios (HTML5) [Ejemplo](~/formularios-html5.png)
 
- ![](https://github.com/apoullion/castelar.poullion.marcelo/formularios-html5.png)
+ ![Ejemplo2](~/formularios-html5.png)
